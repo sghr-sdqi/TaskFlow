@@ -167,3 +167,97 @@ footer {
         flex-direction: column;
     }
 }
+
+
+/* Mobile Responsive Fix */
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 750px;
+    min-width: 0;
+}
+
+/* Input Fix */
+input {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    font-size: 16px;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+input:focus {
+    outline: none;
+    border-color: #b46aff;
+    box-shadow: 0 0 0 2px rgba(180, 106, 255, 0.15);
+}
+
+/* Mobile Layout */
+@media screen and (max-width: 550px) {
+
+    body {
+        padding: 25px 15px;
+    }
+
+    .input-box {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+    }
+
+    #taskInput,
+    #taskDate {
+        width: 100%;
+        min-width: 0;
+        height: 48px;
+        font-size: 16px;
+    }
+
+    #addBtn {
+        width: 100%;
+        min-height: 48px;
+    }
+
+    .stats {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .stats div {
+        padding: 15px 5px;
+        min-width: 0;
+    }
+
+    .stats h2 {
+        font-size: 23px;
+    }
+
+    .stats p {
+        font-size: 11px;
+    }
+
+    li {
+        width: 100%;
+        min-width: 0;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .actions {
+        width: 100%;
+    }
+}
